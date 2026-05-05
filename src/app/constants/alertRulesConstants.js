@@ -1,0 +1,29 @@
+export const ALERT_RULES_SEVERITY_OPTIONS = [
+  "CRITICAL",
+  "WARNING",
+  "INFO",
+];
+ 
+export const ALERT_RULES_RECIPIENT_ROLE_OPTIONS = [
+  "PHARMACIST",
+  "PROCUREMENT_OFFICER",
+  "COMPLIANCE_OFFICER",
+  "ADMINISTRATOR",
+  "AUDITOR",
+  "CLINICIAN",
+  "STOREKEEPER",
+];
+ 
+export const ALERT_RULES_TRIGGER_TYPE_OPTIONS = [
+  "PO_CREATED",
+  "GOODS_RECEIPT_CREATED",
+  "PO_RECEIPT_PENDING",
+  "LOW_STOCK",
+  "NEAR_EXPIRY",
+  "EXPIRED_BATCH",
+  "RECALL_ISSUED",
+  "STOCK_VARIANCE_DETECTED",
+];
+ 
+export const ALERT_RULES_TRIGGER_HELPER_TEXT =
+  "Valid fields: ExpiryDate, QuantityAvailable, Status. Example: ExpiryDate <= Today + 7";
